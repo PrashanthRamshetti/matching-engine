@@ -1,0 +1,26 @@
+Sophie Chen
+sophie.chen@email.com
+
+SUMMARY
+Senior Frontend Engineer with 5 years of experience building fast, accessible
+web applications. Expert in React, TypeScript, and modern CSS. Passionate about
+UI/UX and performance optimisation.
+
+TECHNICAL SKILLS
+JavaScript, TypeScript, React, Vue.js, Node.js, HTML, CSS, GraphQL, REST APIs,
+webpack, Jest, Cypress, Figma, Git, CI/CD, Agile, Scrum
+
+EXPERIENCE
+
+Senior Frontend Engineer | WebProduct Co | 2020 – Present
+- Built and maintained React component library used by 12 product teams
+- TypeScript migration of 80K-line codebase, reducing runtime errors by 40%
+- Integrated REST and GraphQL APIs from backend microservices
+- Mentored 3 junior frontend engineers
+
+Frontend Engineer | StartupXYZ | 2019 – 2020
+- Developed responsive e-commerce UI in Vue.js
+- Implemented accessibility (WCAG 2.1 AA) across all customer-facing pages
+
+EDUCATION
+B.S. Information Technology | State University | 2019

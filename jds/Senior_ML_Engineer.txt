@@ -1,0 +1,29 @@
+Job Title: Senior Machine Learning Engineer
+
+About the Role:
+We are looking for a Senior Machine Learning Engineer to join our AI platform team.
+You will design, build, and deploy production ML and GenAI systems that power our
+core product features.
+
+Required Skills:
+- 5+ years of experience in machine learning or AI engineering
+- Strong Python proficiency (PyTorch, scikit-learn, or TensorFlow)
+- Experience with Large Language Models (LLMs), RAG pipelines, and prompt engineering
+- Hands-on experience with LangChain or LlamaIndex
+- Vector databases (Pinecone, Weaviate, Chroma, or FAISS)
+- MLOps practices: experiment tracking (MLflow), model serving (FastAPI/TorchServe)
+- Cloud deployment (AWS SageMaker, GCP Vertex AI, or Azure ML)
+
+Preferred Skills:
+- Experience with multi-agent systems (CrewAI, AutoGen, LangGraph)
+- Fine-tuning LLMs (LoRA, QLoRA, PEFT)
+- Knowledge of embedding models and sentence transformers
+- Docker, Kubernetes for model deployment
+
+Responsibilities:
+- Build end-to-end ML/GenAI pipelines from data ingestion to production serving
+- Lead technical design reviews and mentor junior engineers
+- Collaborate with product and data teams to define requirements
+- Monitor and improve model performance in production
+
+Seniority: Senior

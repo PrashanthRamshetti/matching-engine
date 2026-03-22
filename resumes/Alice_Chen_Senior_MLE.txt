@@ -1,0 +1,27 @@
+Alice Chen | alice@email.com | linkedin.com/in/alice-chen
+
+SUMMARY
+Senior ML Engineer with 7 years of experience building production ML and GenAI systems.
+Deep expertise in LLMs, RAG pipelines, and multi-agent systems.
+
+SKILLS
+Python, PyTorch, TensorFlow, scikit-learn, LangChain, LlamaIndex, RAG, prompt engineering,
+fine-tuning (LoRA, QLoRA), sentence transformers, Pinecone, FAISS, Weaviate,
+MLflow, FastAPI, Docker, Kubernetes, AWS SageMaker, GCP Vertex AI, large language models,
+generative ai, retrieval augmented generation, multi-agent systems
+
+EXPERIENCE
+Senior ML Engineer | TechCorp AI | 2021 – Present
+- Designed and deployed RAG pipeline serving 10M queries/day using LangChain + Pinecone
+- Fine-tuned LLaMA 2 with QLoRA for domain-specific document understanding
+- Built multi-agent workflows using LangGraph for enterprise automation
+- Led team of 5 engineers; conducted technical design reviews
+- Deployed models to AWS SageMaker with MLflow experiment tracking
+
+ML Engineer | DataStartup | 2018 – 2021
+- Built recommendation system using scikit-learn and PyTorch (40% CTR improvement)
+- Deployed FastAPI model serving layer handling 50K req/min
+- Migrated ML infrastructure to GCP Vertex AI
+
+EDUCATION
+M.S. Computer Science (ML specialization) | Stanford University | 2018

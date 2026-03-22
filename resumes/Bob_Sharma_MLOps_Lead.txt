@@ -1,0 +1,25 @@
+Bob Sharma | bob@email.com
+
+SUMMARY
+Lead ML Engineer and MLOps specialist with 6 years of experience.
+Strong background in LLM deployment, RAG systems, and production ML infrastructure.
+
+SKILLS
+Python, PyTorch, LangChain, large language models, RAG, retrieval augmented generation,
+prompt engineering, sentence transformers, Chroma, FAISS, vector database,
+MLflow, FastAPI, Docker, Kubernetes, AWS, GCP, Azure, generative ai,
+fine-tuning, embeddings, scikit-learn
+
+EXPERIENCE
+Lead ML Engineer | EnterpriseAI Co | 2020 – Present
+- Architected LLM-powered document analysis system with RAG (LangChain + Chroma)
+- Deployed 12 models to production using FastAPI + Docker + Kubernetes
+- Set up MLflow tracking for 30+ experiments; reduced model drift incidents by 60%
+- Mentored 3 junior ML engineers
+
+Senior ML Engineer | CloudAI | 2018 – 2020
+- Built NLP pipelines using BERT and sentence transformers for classification tasks
+- Migrated on-prem ML workloads to AWS SageMaker
+
+EDUCATION
+B.Tech Computer Science | IIT Delhi | 2018

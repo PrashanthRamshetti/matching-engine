@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Environments
+venv/
+.env
+*.yml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model cache (downloaded on first run)
+.cache/
+huggingface/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

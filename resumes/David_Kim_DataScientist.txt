@@ -1,0 +1,23 @@
+David Kim | Data Scientist
+
+SUMMARY
+Data Scientist with 4 years of experience in predictive modelling and NLP.
+Limited exposure to production LLM systems but strong ML fundamentals.
+
+SKILLS
+Python, scikit-learn, TensorFlow, pandas, numpy, SQL, NLP, BERT,
+transformers, Jupyter, matplotlib, AWS, BigQuery, A/B testing,
+machine learning, deep learning, natural language processing
+
+EXPERIENCE
+Data Scientist | RetailCo | 2021 – Present
+- Built customer churn models with scikit-learn (85% AUC)
+- NLP pipeline for product review sentiment analysis using BERT
+- Deployed models as REST API on AWS Lambda
+- Some exposure to OpenAI API for PoC chatbot
+
+Junior Data Scientist | Analytics Agency | 2020 – 2021
+- Exploratory data analysis and feature engineering for ML models
+
+EDUCATION
+B.S. Statistics | UC Berkeley | 2020

@@ -1,0 +1,27 @@
+Marcus Webb
+marcus.webb@email.com
+
+SUMMARY
+Data Scientist with 4 years of experience in predictive modelling, NLP, and
+machine learning. Strong in classical ML and statistical modelling. Some exposure
+to LLM APIs and generative AI tools.
+
+TECHNICAL SKILLS
+Python, scikit-learn, TensorFlow, pandas, numpy, SQL, NLP, BERT, transformers,
+machine learning, deep learning, natural language processing, AWS, BigQuery,
+Tableau, A/B testing, Jupyter
+
+EXPERIENCE
+
+Data Scientist | RetailCorp | 2021 – Present
+- Built customer churn model with scikit-learn (AUC: 0.87), saving $2M annually
+- NLP pipeline for product review sentiment analysis using BERT (84% accuracy)
+- Deployed models as REST API on AWS Lambda
+- Used OpenAI API for an internal PoC chatbot (not production)
+
+Junior Data Scientist | Analytics Co | 2020 – 2021
+- Exploratory data analysis and feature engineering for classification models
+- Built dashboards in Tableau for business stakeholders
+
+EDUCATION
+B.S. Statistics | UC San Diego | 2020

@@ -1,0 +1,21 @@
+Carol Nguyen
+
+SKILLS
+Python, PyTorch, scikit-learn, LangChain, LlamaIndex, large language models,
+generative ai, RAG, retrieval augmented generation, prompt engineering,
+Pinecone, Weaviate, fine-tuning, LoRA, QLoRA, sentence transformers,
+multi-agent systems, FastAPI, MLflow, AWS SageMaker, GCP Vertex AI, Docker
+
+EXPERIENCE
+GenAI Engineer | AILabs Inc | 2022 – Present (3 years)
+- Built agentic RAG platform using LlamaIndex + Pinecone + Weaviate
+- Developed multi-agent system (LangChain) for automated research summarisation
+- Fine-tuned Mistral 7B with LoRA for financial document Q&A
+- Production deployment on GCP Vertex AI with A/B testing framework
+
+ML Engineer | NLP Startup | 2019 – 2022
+- Sentence transformer models for semantic search (5 years Python experience total)
+- Built scikit-learn classifiers for text categorisation at scale
+
+EDUCATION
+M.S. Data Science | Carnegie Mellon | 2019

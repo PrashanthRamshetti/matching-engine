@@ -1,0 +1,32 @@
+Aisha Patel
+aisha.patel@email.com | linkedin.com/in/aisha-patel
+
+SUMMARY
+Senior ML Engineer with 6 years of experience building production GenAI and ML systems.
+Deep expertise in LLMs, RAG pipelines, LangChain, and multi-agent systems. Passionate
+about taking AI from PoC to production at scale.
+
+TECHNICAL SKILLS
+Python, PyTorch, TensorFlow, scikit-learn, LangChain, LlamaIndex, large language models,
+generative ai, RAG, retrieval augmented generation, prompt engineering, fine-tuning,
+LoRA, QLoRA, sentence transformers, Pinecone, FAISS, Weaviate, vector database,
+MLflow, FastAPI, Docker, Kubernetes, AWS SageMaker, GCP Vertex AI, Azure ML,
+multi-agent systems, embeddings, observability
+
+EXPERIENCE
+
+Senior ML Engineer | NovaTech AI | 2021 – Present
+- Designed and deployed RAG pipeline serving 8M queries/day using LangChain + Pinecone
+- Fine-tuned LLaMA 2 with QLoRA for domain-specific document understanding (F1: 0.89)
+- Built multi-agent workflow using LangGraph for enterprise document automation
+- Led team of 4 engineers; conducted design reviews and mentored 2 junior engineers
+- Deployed models to AWS SageMaker with MLflow experiment tracking and Prometheus monitoring
+
+ML Engineer | DataScale Inc | 2018 – 2021
+- Built recommendation system using PyTorch (38% CTR improvement)
+- Deployed FastAPI model serving layer handling 30K req/min on GCP Vertex AI
+- Set up MLflow tracking for 20+ experiments
+
+EDUCATION
+M.S. Computer Science (Machine Learning) | Georgia Tech | 2018
+B.S. Computer Science | University of Michigan | 2016
